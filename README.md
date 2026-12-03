@@ -17,15 +17,6 @@ plans.csv	Catálogo de planes: precio, minutos, mensajes y GB incluidos, costo p
 users_latam.csv	Clientes: edad, ciudad, fecha de registro, plan, fecha de churn	4,000
 usage.csv	Detalle de uso: llamadas (duración) y mensajes (longitud)	40,000
 
-Los archivos CSV no se incluyen en este repositorio. Colócalos en la carpeta datasets/ (o ajusta las rutas en el notebook, que usa /datasets/plans.csv, /datasets/users_latam.csv y /datasets/usage.csv).
-
-Herramientas
-Python 3
-pandas, numpy
-seaborn, matplotlib
-Jupyter Notebook
-Cómo reproducir el análisis
-bash
 # 1. Clonar el repositorio
 git clone <URL-DEL-REPOSITORIO>
 cd <NOMBRE-DEL-REPOSITORIO>
