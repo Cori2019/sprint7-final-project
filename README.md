@@ -148,4 +148,5 @@ Las acciones son hipótesis a validar con más datos, no consecuencias demostrad
 
 ## Autora
 
-Zizil · Proyecto 6 del curso de análisis de datos
+Corinna Méndez. 
+Proyecto 6 del curso de análisis de datos.
