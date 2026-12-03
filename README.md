@@ -139,7 +139,7 @@ Las acciones son hipótesis a validar con más datos, no consecuencias demostrad
 ```
 .
 ├── README.md
-├── <notebook>.ipynb      # notebook del análisis
+├── <S7 Version-Estudiante-Project-ConnectaTel.ipynb      # notebook del análisis
 └── datasets/             # CSV (no incluidos; ver "Datos")
     ├── plans.csv
     ├── users_latam.csv
