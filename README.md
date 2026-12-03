@@ -1,5 +1,3 @@
-# sprint7-final-project
-
 # Análisis de uso de clientes: ConnectaTel
 
 Proyecto de análisis de datos sobre el comportamiento de uso (llamadas y mensajes) de los clientes de **ConnectaTel**, una empresa de telecomunicaciones con operaciones en México y Colombia. El uso analizado cubre del 1 de enero al 30 de junio de 2024.
@@ -150,5 +148,4 @@ Las acciones son hipótesis a validar con más datos, no consecuencias demostrad
 
 ## Autora
 
-Corinna Méndes 
-Proyecto 6 del curso de análisis de datos
+Zizil · Proyecto 6 del curso de análisis de datos
